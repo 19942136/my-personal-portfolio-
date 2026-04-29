@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4e1d2;
+}
+
+
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+
+.text {
+  background-color: #f3e8ff;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 500px;
+}
+
+
+.image {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+
+nav {
+  margin-top: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  border-radius: 5px;
+  margin-right: 10px;
+  display: inline-block;
+}
+
+nav a:hover {
+  background-color: #555;
+}
+
+
+
+.about-container {
+  background-color: #ffffff;
+  padding: 40px;
+  margin: 40px auto;
+  max-width: 700px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+
+h3 {
+  color: #6b21a8;
+  margin-top: 30px;
+}
+
+
+p {
+  line-height: 1.6;
+  color: #333;
+}
+
+
+ul {
+  list-style-position: inside;
+  padding: 0;
+  margin-top: 10px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 20px;
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #555;
+}
+
+
+
+@media (max-width: 768px) {
+
+
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .image {
+    margin-top: 20px;
+  }
+}
+.contact-container {
+  background-color: #ffffff;
+  padding: 60px;
+  margin: 60px auto;
+  max-width: 700px;
+  border-radius: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.contact-links a {
+  text-decoration: none;
+  padding: 10px 20px;
+  background-color: f3e8ff;
+  color: black;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.contact-links a:hover {
+  background-color: #555555;
+}
